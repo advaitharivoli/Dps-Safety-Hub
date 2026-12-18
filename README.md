@@ -2,6 +2,8 @@
 
 A modern, professional, and secure bullying reporting and registry system designed for schools. This project demonstrates a multi-role workflow from student reporting to principal-level final actions, integrated with mock CCTV evidence.
 
+https://stitch.google.com/preview/8398984944378520319?node-id=2c91efd03d1447fc900b102fc924de4a
+
 ## 🚀 Live Demo
 You can view the live demo here: **https://advaitharivoli.github.io/Dps-Safety-Hub/**
 
